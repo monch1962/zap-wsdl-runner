@@ -9,5 +9,5 @@ pytz==2025.2
 requests==2.32.4
 requests-file==2.1.0
 requests-toolbelt==1.0.0
-urllib3==2.5.0
+urllib3==2.6.3
 zeep==4.3.1
